@@ -1,4 +1,4 @@
-# 🏦 Plataforma de Gestión de Fondos – BTG Pactual
+# 🏦 Plataforma de Gestión de Fondos
 
 Prueba técnica para el cargo de **Ingeniero de Desarrollo Back End**. Esta aplicación permite a los clientes gestionar sus fondos de inversión de forma autónoma, brindando funcionalidades de suscripción, cancelación, historial de transacciones y notificaciones vía correo electrónico o SMS.
 
